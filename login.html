@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>中古潮-会员登录</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="index.html">首页</a ></li>
+        <li><a href="goods.html">文创商品</a ></li>
+        <li><a href="article.html">官方公众号</a ></li>
+        <li><a href="login.html" class="active">会员登录</a ></li>
+    </ul>
+</nav>
+
+<div class="container">
+    <h2 class="main-title">会员登录中心</h2>
+    <form action="index.html" method="get" class="login-form">
+        <div class="form-item">
+            <label>账号：</label>
+            <input type="text" placeholder="请输入会员账号">
+        </div>
+        <div class="form-item">
+            <label>密码：</label>
+            <input type="password" placeholder="请输入登录密码">
+        </div>
+		<div class="form-item">
+		    <label>邮箱：</label>
+		    <input type="password" placeholder="请输入邮箱账号">
+		</div>
+        <div class="form-item">
+            <label>会员类型：</label>
+            <input type="radio" name="vip">普通会员
+            <input type="radio" name="vip">非遗爱好者
+        </div>
+        <div class="form-item">
+            <input type="checkbox" id="save">
+            <label for="save" style="font-size: 14px;">记住登录状态</label>
+        </div>
+        <div>
+            <button type="submit" class="btn">立即登录</button>
+            <button type="reset" class="btn"> 重置信息 </button>
+        </div>
+    </form>
+</div>
+
+<footer>
+    <p>版权所有 © 2026 中古潮非遗文创 | 加入中古潮会员，独享藏品优惠与手工定制服务</p >
+</footer>
+</body>
+</html>
